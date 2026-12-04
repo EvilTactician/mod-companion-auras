@@ -47,6 +47,7 @@ TARGET_UNIT_CASTER = 1
 ATTR0_DO_NOT_DISPLAY = 0x00000080
 ATTR0_NO_AURA_CANCEL = 0x80000000
 ATTR3_ALLOW_AURA_WHILE_DEAD = 0x00100000
+NO_ITEM_REQUIRED = -1          # EquippedItemClass: the aura needs no equipped item
 DURATION_INFINITE = 21
 RANGE_SELF = 1
 CAST_INSTANT = 1
@@ -393,6 +394,7 @@ def make_spell(spell_id, name, text, effects, icon, hidden):
         "ID": spell_id,
         "Attributes": attributes,
         "AttributesEx3": ATTR3_ALLOW_AURA_WHILE_DEAD,
+        "EquippedItemClass": NO_ITEM_REQUIRED,   # 0 would mean "needs a consumable equipped"
         "CastingTimeIndex": CAST_INSTANT,
         "DurationIndex": DURATION_INFINITE,
         "RangeIndex": RANGE_SELF,
