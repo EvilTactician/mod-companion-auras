@@ -20,6 +20,7 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (20371, 24696, 951020, 0, 0, 0, 'Aquatic', 0, 1),
 (35350, 46426, 951020, 0, 0, 0, 'Aquatic', 0, 1),
 (46545, 65381, 951020, 0, 0, 0, 'Aquatic', 0, 1),
+(30360, 24988, 951021, 0, 0, 0, 'Aquatic', 1, 0),
 (27445, 33050, 951020, 0, 0, 0, 'Aquatic', 0, 1),
 (33993, 43918, 951021, 0, 0, 0, 'Aquatic', 1, 0),
 (33818, 43698, 951020, 0, 0, 0, 'Aquatic', 0, 1),
@@ -52,8 +53,10 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (11023, 10685, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (29958, 36031, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (11110, 13548, 951022, 0, 0, 0, 'Feathered', 0, 1),
+(32616, 40614, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (29953, 36027, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (49662, 69535, 951022, 0, 0, 0, 'Feathered', 0, 0),
+(31760, 39181, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (44980, 62542, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (8496, 10680, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (8492, 10683, 951022, 0, 0, 0, 'Feathered', 0, 1),
@@ -61,6 +64,7 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (8495, 10684, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (29957, 36029, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (39896, 61348, 951022, 0, 0, 0, 'Feathered', 0, 1),
+(44810, 61773, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (39899, 61349, 951022, 0, 0, 0, 'Feathered', 0, 1),
 (49663, 69536, 951022, 0, 0, 0, 'Feathered', 0, 0),
 (46398, 65358, 951002, 0, 0, 0, 'Feline', 0, 1),
@@ -77,10 +81,14 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (49646, 69452, 951007, 0, 0, 0, 'Fiery', 1, 0),
 (35504, 46599, 951007, 0, 0, 0, 'Fiery', 1, 1),
 (29956, 36028, 951006, 0, 0, 0, 'Fiery', 0, 1),
+(34955, 45890, 951006, 0, 0, 0, 'Fiery', 0, 1),
 (39286, 52615, 951009, 0, 0, 0, 'Frosty', 1, 0),
+(53641, 74932, 951008, 0, 0, 0, 'Frosty', 0, 1),
+(21308, 26529, 951008, 0, 0, 0, 'Frosty', 0, 1),
 (44723, 61357, 951008, 0, 0, 0, 'Frosty', 0, 1),
 (22781, 28505, 951008, 0, 0, 0, 'Frosty', 0, 1),
 (8497, 10711, 951008, 0, 0, 0, 'Frosty', 0, 1),
+(21309, 26045, 951008, 0, 0, 0, 'Frosty', 0, 1),
 (41133, 55068, 951008, 0, 0, 0, 'Frosty', 0, 0),
 (44984, 62562, 951028, 0, 3, 0, 'Green thumb', 0, 1),
 (44965, 62491, 951028, 0, 3, 0, 'Green thumb', 0, 1),
@@ -94,7 +102,10 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (32498, 40405, 951034, 0, 1, 5, 'Lucky', 0, 0),
 (37297, 48406, 951035, 0, 1, 6, 'Lucky', 1, 0),
 (34518, 45174, 951034, 0, 1, 5, 'Lucky', 0, 0),
+(21301, 26533, 951034, 0, 1, 5, 'Lucky', 0, 1),
+(21305, 26541, 951034, 0, 1, 5, 'Lucky', 0, 1),
 (34519, 45175, 951034, 0, 1, 5, 'Lucky', 0, 0),
+(44794, 61725, 951034, 0, 1, 5, 'Lucky', 0, 1),
 (22235, 27570, 951034, 0, 1, 5, 'Lucky', 0, 1),
 (49287, 68767, 951035, 0, 1, 6, 'Lucky', 1, 0),
 (32233, 39709, 951034, 0, 1, 5, 'Lucky', 0, 1),
@@ -120,6 +131,7 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (48122, 67418, 951012, 0, 0, 0, 'Predator', 0, 1),
 (48124, 67419, 951012, 0, 0, 0, 'Predator', 0, 1),
 (48126, 67420, 951013, 0, 0, 0, 'Predator', 1, 1),
+(12264, 15999, 951012, 0, 0, 0, 'Predator', 0, 1),
 (13582, 17709, 951013, 0, 0, 0, 'Predator', 1, 1),
 (11826, 15049, 951024, 0, 2, 0, 'Prospector', 0, 1),
 (11825, 15048, 951024, 0, 2, 0, 'Prospector', 0, 1),
@@ -136,6 +148,7 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (46831, 66175, 951010, 0, 0, 0, 'Shadowy', 0, 1),
 (45606, 63712, 951010, 0, 0, 0, 'Shadowy', 0, 1),
 (33154, 42609, 951010, 0, 0, 0, 'Shadowy', 0, 1),
+(32617, 40613, 951010, 0, 0, 0, 'Shadowy', 0, 1),
 (38050, 49964, 951011, 0, 0, 0, 'Shadowy', 1, 1),
 (44971, 62510, 951010, 0, 0, 0, 'Shadowy', 0, 1),
 (38658, 51851, 951010, 0, 0, 0, 'Shadowy', 0, 1),
@@ -146,6 +159,7 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (39656, 53082, 951019, 0, 0, 0, 'Soothing', 1, 0),
 (44819, 61855, 951015, 0, 0, 0, 'Sturdy', 1, 0),
 (44970, 62508, 951014, 0, 0, 0, 'Sturdy', 0, 1),
+(32622, 40634, 951014, 0, 0, 0, 'Sturdy', 0, 1),
 (13583, 17707, 951015, 0, 0, 0, 'Sturdy', 1, 1),
 (49912, 70613, 951014, 0, 0, 0, 'Sturdy', 0, 1),
 (23007, 28739, 951014, 0, 0, 0, 'Sturdy', 0, 1),
@@ -156,6 +170,7 @@ INSERT INTO `mod_companion_auras` (`item_entry`, `summon_spell`, `aura_spell`, `
 (39898, 61351, 951004, 0, 0, 0, 'Venomous', 0, 1),
 (10392, 10717, 951004, 0, 0, 0, 'Venomous', 0, 1),
 (44973, 62513, 951004, 0, 0, 0, 'Venomous', 0, 1),
+(12529, 16450, 951004, 0, 0, 0, 'Venomous', 0, 1),
 (50446, 71840, 951004, 0, 0, 0, 'Venomous', 0, 1),
 (29901, 35907, 951000, 951100, 0, 0, 'Wise', 0, 1),
 (29960, 36034, 951001, 951101, 0, 0, 'Wise', 1, 1),
@@ -223,6 +238,7 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 25% while summoned.') WHERE `entry` = 20371;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 25% while summoned.') WHERE `entry` = 35350;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 25% while summoned.') WHERE `entry` = 46545;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 30% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 30360;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 25% while summoned.') WHERE `entry` = 27445;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 30% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 33993;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Swim speed increased by 25% while summoned.') WHERE `entry` = 33818;
@@ -255,8 +271,10 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 11023;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 29958;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 11110;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 32616;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 29953;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 49662;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 31760;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 44980;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 8496;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 8492;
@@ -264,6 +282,7 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 8495;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 29957;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 39896;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 44810;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned.') WHERE `entry` = 39899;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Falling damage reduced, as if you fell 20 yards less while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 49663;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Critical strike chance increased by 2% while summoned.') WHERE `entry` = 46398;
@@ -280,10 +299,14 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Fire damage done increased by 4% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 49646;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Fire damage done increased by 4% while summoned.') WHERE `entry` = 35504;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Fire damage done increased by 3% while summoned.') WHERE `entry` = 29956;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Fire damage done increased by 3% while summoned.') WHERE `entry` = 34955;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 4% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 39286;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned.') WHERE `entry` = 53641;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned.') WHERE `entry` = 21308;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned.') WHERE `entry` = 44723;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned.') WHERE `entry` = 22781;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned.') WHERE `entry` = 8497;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned.') WHERE `entry` = 21309;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Frost damage done increased by 3% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 41133;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Herbalism gives 1 extra of the node''s main herb while summoned.') WHERE `entry` = 44984;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Herbalism gives 1 extra of the node''s main herb while summoned.') WHERE `entry` = 44965;
@@ -297,7 +320,10 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 32498;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 6% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 37297;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 34518;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned.') WHERE `entry` = 21301;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned.') WHERE `entry` = 21305;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 34519;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned.') WHERE `entry` = 44794;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned.') WHERE `entry` = 22235;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 6% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 49287;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Your share of looted gold increased by 5% while summoned.') WHERE `entry` = 32233;
@@ -323,6 +349,7 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Physical damage done increased by 3% while summoned.') WHERE `entry` = 48122;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Physical damage done increased by 3% while summoned.') WHERE `entry` = 48124;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Physical damage done increased by 4% while summoned.') WHERE `entry` = 48126;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Physical damage done increased by 3% while summoned.') WHERE `entry` = 12264;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Physical damage done increased by 4% while summoned.') WHERE `entry` = 13582;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Mining gives 1 extra of the vein''s main ore while summoned.') WHERE `entry` = 11826;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Mining gives 1 extra of the vein''s main ore while summoned.') WHERE `entry` = 11825;
@@ -339,6 +366,7 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 3% while summoned.') WHERE `entry` = 46831;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 3% while summoned.') WHERE `entry` = 45606;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 3% while summoned.') WHERE `entry` = 33154;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 3% while summoned.') WHERE `entry` = 32617;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 4% while summoned.') WHERE `entry` = 38050;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 3% while summoned.') WHERE `entry` = 44971;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Shadow damage done increased by 3% while summoned.') WHERE `entry` = 38658;
@@ -349,6 +377,7 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Healing done increased by 4% and threat generated reduced by 6% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 39656;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Stamina increased by 4% while summoned. Very rarely dropped by creatures anywhere.') WHERE `entry` = 44819;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Stamina increased by 3% while summoned.') WHERE `entry` = 44970;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Stamina increased by 3% while summoned.') WHERE `entry` = 32622;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Stamina increased by 4% while summoned.') WHERE `entry` = 13583;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Stamina increased by 3% while summoned.') WHERE `entry` = 49912;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Stamina increased by 3% while summoned.') WHERE `entry` = 23007;
@@ -359,6 +388,7 @@ UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`descript
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Nature damage done increased by 3% while summoned.') WHERE `entry` = 39898;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Nature damage done increased by 3% while summoned.') WHERE `entry` = 10392;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Nature damage done increased by 3% while summoned.') WHERE `entry` = 44973;
+UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Nature damage done increased by 3% while summoned.') WHERE `entry` = 12529;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Nature damage done increased by 3% while summoned.') WHERE `entry` = 50446;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Mana and energy regeneration, rage gained and rune regeneration increased by 5% while summoned.') WHERE `entry` = 29901;
 UPDATE `item_template` SET `description` = CONCAT(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)), IF(TRIM(SUBSTRING_INDEX(`description`, 'Companion:', 1)) = '', '', ' '), 'Companion: Mana and energy regeneration, rage gained and rune regeneration increased by 6% while summoned.') WHERE `entry` = 29960;

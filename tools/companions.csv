@@ -3,6 +3,7 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 20371,Blue Murloc Egg,Aquatic,Common,Yes,24696
 35350,Chuck's Bucket,Aquatic,Common,Yes,46426
 46545,Curious Oracle Hatchling,Aquatic,Common,Yes,65381
+30360,Lurky's Egg,Aquatic,Rare,No,24988
 27445,Magical Crawdad Box,Aquatic,Common,Yes,33050
 33993,Mojo,Aquatic,Rare,No,43918
 33818,Muckbreath's Bucket,Aquatic,Common,Yes,43698
@@ -35,8 +36,10 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 11023,Ancona Chicken,Feathered,Common,Yes,10685
 29958,Blue Dragonhawk Hatchling,Feathered,Common,Yes,36031
 11110,Chicken Egg,Feathered,Common,Yes,13548
+32616,Egbert's Egg,Feathered,Common,Yes,40614
 29953,Golden Dragonhawk Hatchling,Feathered,Common,Yes,36027
 49662,Gryphon Hatchling,Feathered,Common,No,69535
+31760,Miniwing,Feathered,Common,Yes,39181
 44980,Mulgore Hatchling,Feathered,Common,Yes,62542
 8496,Parrot Cage (Cockatiel),Feathered,Common,Yes,10680
 8492,Parrot Cage (Green Wing Macaw),Feathered,Common,Yes,10683
@@ -44,6 +47,7 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 8495,Parrot Cage (Senegal),Feathered,Common,Yes,10684
 29957,Silver Dragonhawk Hatchling,Feathered,Common,Yes,36029
 39896,Tickbird Hatchling,Feathered,Common,Yes,61348
+44810,Turkey Cage,Feathered,Common,Yes,61773
 39899,White Tickbird Hatchling,Feathered,Common,Yes,61349
 49663,Wind Rider Cub,Feathered,Common,No,69536
 46398,Calico Cat,Feline,Common,Yes,65358
@@ -60,10 +64,14 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 49646,Core Hound Pup,Fiery,Rare,No,69452
 35504,Phoenix Hatchling,Fiery,Rare,Yes,46599
 29956,Red Dragonhawk Hatchling,Fiery,Common,Yes,36028
+34955,Scorched Stone,Fiery,Common,Yes,45890
 39286,Frosty's Collar,Frosty,Rare,No,52615
+53641,Ice Chip,Frosty,Common,Yes,74932
+21308,Jingling Bell,Frosty,Common,Yes,26529
 44723,Nurtured Penguin Egg,Frosty,Common,Yes,61357
 22781,Polar Bear Collar,Frosty,Common,Yes,28505
 8497,Rabbit Crate (Snowshoe),Frosty,Common,Yes,10711
+21309,Snowman Kit,Frosty,Common,Yes,26045
 41133,Unhatched Mr. Chilly,Frosty,Common,No,55068
 44984,Ammen Vale Lashling,Green thumb,Common,Yes,62562
 44965,Teldrassil Sproutling,Green thumb,Common,Yes,62491
@@ -77,7 +85,10 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 32498,Fortune Coin,Lucky,Common,No,40405
 37297,Gold Medallion,Lucky,Rare,No,48406
 34518,Golden Pig Coin,Lucky,Common,No,45174
+21301,Green Helper Box,Lucky,Common,Yes,26533
+21305,Red Helper Box,Lucky,Common,Yes,26541
 34519,Silver Pig Coin,Lucky,Common,No,45175
+44794,Spring Rabbit's Foot,Lucky,Common,Yes,61725
 22235,Truesilver Shafted Arrow,Lucky,Common,Yes,27570
 49287,Tuskarr Kite,Lucky,Rare,No,68767
 32233,Wolpertinger's Tankard,Lucky,Common,Yes,39709
@@ -103,6 +114,7 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 48122,Ravasaur Hatchling,Predator,Common,Yes,67418
 48124,Razormaw Hatchling,Predator,Common,Yes,67419
 48126,Razzashi Hatchling,Predator,Rare,Yes,67420
+12264,Worg Carrier,Predator,Common,Yes,15999
 13582,Zergling Leash,Predator,Rare,Yes,17709
 11826,Lil' Smoky,Prospector,Common,Yes,15049
 11825,Pet Bombling,Prospector,Common,Yes,15048
@@ -119,6 +131,7 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 46831,Macabre Marionette,Shadowy,Common,Yes,66175
 45606,Sen'jin Fetish,Shadowy,Common,Yes,63712
 33154,Sinister Squashling,Shadowy,Common,Yes,42609
+32617,Sleepy Willy,Shadowy,Common,Yes,40613
 38050,Soul-Trader Beacon,Shadowy,Rare,Yes,49964
 44971,Tirisfal Batling,Shadowy,Common,Yes,62510
 38658,Vampiric Batling,Shadowy,Common,Yes,51851
@@ -129,6 +142,7 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 39656,Tyrael's Hilt,Soothing,Rare,No,53082
 44819,Baby Blizzard Bear,Sturdy,Rare,No,61855
 44970,Dun Morogh Cub,Sturdy,Common,Yes,62508
+32622,Elekk Training Collar,Sturdy,Common,Yes,40634
 13583,Panda Collar,Sturdy,Rare,Yes,17707
 49912,Perky Pug,Sturdy,Common,Yes,70613
 23007,Piglet's Collar,Sturdy,Common,Yes,28739
@@ -139,6 +153,7 @@ item_entry,companion,group,rarity,obtainable,summon_spell
 39898,Cobra Hatchling,Venomous,Common,Yes,61351
 10392,Crimson Snake,Venomous,Common,Yes,10717
 44973,Durotar Scorpion,Venomous,Common,Yes,62513
+12529,Smolderweb Carrier,Venomous,Common,Yes,16450
 50446,Toxic Wasteling,Venomous,Common,Yes,71840
 29901,Blue Moth Egg,Wise,Common,Yes,35907
 29960,Captured Firefly,Wise,Rare,Yes,36034
