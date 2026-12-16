@@ -91,7 +91,6 @@ The buff bar takes each aura's name, icon and tooltip from the client's `Spell.d
 3. Put the patch in each client's `Data/enUS` folder, named so it loads after your other custom patches.
 4. Delete each client's `Cache` folder once, so the new companion item tooltips show.
 
-
 ## Tuning the buffs
 
 All sizes and groups come from two files:
