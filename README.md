@@ -91,13 +91,6 @@ The buff bar takes each aura's name, icon and tooltip from the client's `Spell.d
 3. Put the patch in each client's `Data/enUS` folder, named so it loads after your other custom patches.
 4. Delete each client's `Cache` folder once, so the new companion item tooltips show.
 
-**Client mods with their own DBCs.** A patch only wins if it loads last, and patches in `Data/`
-load after those in `Data/enUS`. A client mod that ships its own `Spell.dbc` in `Data/` (Project
-Reforged's `patch-P`, for example) therefore hides this patch's changes. Merge them instead: start
-from this module's `Spell.dbc`, copy over only the fields the mod changes compared with the original
-(Reforged changes the visual of 37 spells in `Spell.dbc` and nothing else), and put the result in a
-`Data/` patch that sorts after the mod's (`patch-Z`, say). Rebuild it whenever either side changes.
-Combining all your modules' patches into that one patch works too, and is easier to keep in step.
 
 ## Tuning the buffs
 
